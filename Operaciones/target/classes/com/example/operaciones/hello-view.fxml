@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="322.0" prefWidth="271.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.operaciones.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Pane prefHeight="200.0" prefWidth="91.0">
+         <children>
+            <TextField fx:id="txtNumero2" layoutX="41.0" layoutY="75.0" />
+            <TextField fx:id="txtNumero1" layoutX="41.0" layoutY="24.0" />
+            <Label fx:id="lblResultado" layoutX="82.0" layoutY="117.0" text="RESULTADO" />
+            <Button layoutX="63.0" layoutY="142.0" mnemonicParsing="false" onAction="#onSumarClick" text="Sumar" textFill="#171717">
+               <font>
+                  <Font name="Book Antiqua" size="13.0" />
+               </font>
+            </Button>
+            <Button layoutX="6.0" layoutY="142.0" mnemonicParsing="false" onAction="#onRestarClick" text="Resta" />
+            <Button layoutX="126.0" layoutY="142.0" mnemonicParsing="false" onAction="#onMultiplicarClick" text="Multiplicacion" />
+            <Button layoutX="91.0" layoutY="174.0" mnemonicParsing="false" onAction="#onDivisionClick" text="División" />
+         </children>
+      </Pane>
+   </children>
+</VBox>
